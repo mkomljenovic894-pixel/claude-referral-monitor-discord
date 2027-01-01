@@ -207,9 +207,9 @@
   },
   "sourceBackoff": {
     "Reddit public keyword search": "2026-12-30T18:47:23.929Z",
-    "Reddit comments": "2027-01-01T04:12:58.965Z",
-    "Reddit posts": "2027-01-01T04:12:58.965Z",
-    "Guest pass directory": "2027-01-01T04:12:58.965Z",
+    "Reddit comments": "2027-01-01T05:12:12.986Z",
+    "Reddit posts": "2027-01-01T05:12:12.986Z",
+    "Guest pass directory": "2027-01-01T05:12:12.986Z",
     "X public keyword search": "2026-12-30T18:47:23.929Z"
   },
   "searchCredits": {
@@ -219,10 +219,10 @@
   "xSearch": {
     "completedAt": "2026-12-29T22:49:37.773Z"
   },
-  "lastScanAt": "2027-01-01T03:42:58.965Z",
+  "lastScanAt": "2027-01-01T04:42:12.986Z",
   "keywordSearchAt": {
-    "x": "2027-01-01T03:42:58.965Z",
-    "reddit": "2027-01-01T03:42:58.965Z"
+    "x": "2027-01-01T04:42:12.986Z",
+    "reddit": "2027-01-01T04:42:12.986Z"
   },
   "snapshotAt": "2026-12-24T17:00:38.000Z",
   "messages": {}
