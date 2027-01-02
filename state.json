@@ -190,7 +190,7 @@
     "d44cfb89a6468fb07c0a35424e8000a1505b4ff64d695169e1904ced84810ab0": "2026-12-29T17:30:11.097Z",
     "720ef1af86d0ff858cbece368a81efa6143f9e6beba5cf331f49c075b9b937bb": "2026-12-29T22:49:55.569Z"
   },
-  "lastCheckDay": "2027-01-01",
+  "lastCheckDay": "2027-01-02",
   "sources": {
     "available": [
       "NodeLoc",
@@ -207,22 +207,22 @@
   },
   "sourceBackoff": {
     "Reddit public keyword search": "2026-12-30T18:47:23.929Z",
-    "Reddit comments": "2027-01-02T00:08:48.314Z",
-    "Reddit posts": "2027-01-02T00:08:48.314Z",
-    "Guest pass directory": "2027-01-02T00:08:48.314Z",
+    "Reddit comments": "2027-01-02T00:42:27.335Z",
+    "Reddit posts": "2027-01-02T00:42:27.335Z",
+    "Guest pass directory": "2027-01-02T00:42:27.335Z",
     "X public keyword search": "2026-12-30T18:47:23.929Z"
   },
   "searchCredits": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "spent": 0
   },
   "xSearch": {
     "completedAt": "2026-12-29T22:49:37.773Z"
   },
-  "lastScanAt": "2027-01-01T23:38:48.314Z",
+  "lastScanAt": "2027-01-02T00:12:27.335Z",
   "keywordSearchAt": {
-    "x": "2027-01-01T23:38:48.314Z",
-    "reddit": "2027-01-01T23:38:48.314Z"
+    "x": "2027-01-02T00:12:27.335Z",
+    "reddit": "2027-01-02T00:12:27.335Z"
   },
   "snapshotAt": "2026-12-24T17:00:38.000Z",
   "messages": {}
